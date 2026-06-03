@@ -1,0 +1,6 @@
+{
+  "name": "Note & Expense Tracker",
+  "description": "A elegant and modern offline-first app to write premium notes and track expenses, featuring analytics, filtering, and deep categorization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
